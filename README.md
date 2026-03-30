@@ -1,15 +1,11 @@
-# Advent of Code 2024 — Day 2: Red-Nosed Reports
+# Red-Nosed Reports — Advent of Code 2024, Day 2
 
-## Problem
-Given a list of reports (sequences of numbers), count how many are "safe".
-A report is safe if its levels are either all increasing or all decreasing,
-and any two adjacent levels differ by at least 1 and at most 3.
+Solution for Advent of Code puzzle — a small input parser 
+written in JavaScript.
 
-[Full problem description](https://adventofcode.com/2024/day/2)
+Parses structured report data and evaluates safety conditions 
+across sequences of numbers.
 
-## Solution
-Pure JS, no dependencies. Parses input from `input.txt`,
-filters reports through an `isValid` check, returns the count.
+🔗 [Original puzzle](https://adventofcode.com/2024/day/2)
 
-## Run
-node solution.js
+**Stack:** JavaScript, Node.js
